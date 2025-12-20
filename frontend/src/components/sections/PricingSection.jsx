@@ -109,7 +109,7 @@ const PricingSection = () => {
             <Button
               size="lg"
               className="w-full btn-primary text-lg py-6 rounded-xl group"
-              onClick={() => navigate('/signup')}
+              onClick={() => window.open('https://whop.com/toolsuite/buy-vip/?a=mrtrendtime', '_blank')}
             >
               Get Started Now
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
