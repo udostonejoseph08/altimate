@@ -1,34 +1,36 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* ToolSuite App Styles */
+
+.App {
+  min-height: 100vh;
+  background-color: var(--ts-bg-primary);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Section spacing */
+section {
+  position: relative;
+  overflow: hidden;
 }
 
-.App-link {
-    color: #61dafb;
+/* Container max-width */
+.container-ts {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+@media (min-width: 768px) {
+  .container-ts {
+    padding: 0 48px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-ts {
+    padding: 0 64px;
+  }
 }
