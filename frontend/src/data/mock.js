@@ -10,7 +10,7 @@ export const heroData = {
     { value: "4,000+", label: "Active Users" },
     { value: "$6,000+", label: "Saved Monthly" }
   ],
-  price: "$50",
+  price: "$29.95",
   period: "/month"
 };
 
