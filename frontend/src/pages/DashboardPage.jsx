@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Wrench, LogOut, Settings, User, Crown, ExternalLink } from 'lucide-react';
+import { LogOut, Settings, Crown, ExternalLink } from 'lucide-react';
 import * as LucideIcons from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { toolCategories } from '../data/mock';
@@ -28,10 +28,11 @@ const DashboardPage = () => {
       <header className="bg-[#1A1D24] border-b border-[#2A2D35]">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-lg bg-[#007AFF] flex items-center justify-center">
-              <Wrench className="w-5 h-5 text-white" />
-            </div>
-            <span className="text-xl font-bold text-white">ToolSuite</span>
+            <img 
+              src="/images/toolsuite-logo.png" 
+              alt="ToolSuite" 
+              className="h-10 w-auto object-contain"
+            />
           </Link>
 
           <div className="flex items-center gap-4">
