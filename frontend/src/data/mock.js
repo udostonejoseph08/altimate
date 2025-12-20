@@ -4,7 +4,7 @@ export const heroData = {
   badge: "#1 on the market",
   title: "ALL YOUR TOOLS.",
   highlight: "ONE LOGIN.",
-  subtitle: "50+ premium tools for AI, product research, ecom, content, ads & automation — all under one subscription.",
+  subtitle: "Access 50+ premium AI tools for product research, eCommerce, content creation, advertising, and automation — all included in one affordable, all-in-one subscription designed to streamline your workflow and boost productivity.",
   stats: [
     { value: "50+", label: "Premium Tools" },
     { value: "4,000+", label: "Active Users" },
