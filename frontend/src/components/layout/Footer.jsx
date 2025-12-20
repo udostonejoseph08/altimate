@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Wrench, Twitter, Instagram, Mail, ExternalLink } from 'lucide-react';
+import { Twitter, Instagram, Mail, ExternalLink } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -47,10 +47,11 @@ const Footer = () => {
           {/* Brand */}
           <div className="lg:col-span-2">
             <Link to="/" className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-[#007AFF] flex items-center justify-center">
-                <Wrench className="w-5 h-5 text-white" />
-              </div>
-              <span className="text-xl font-bold text-white">ToolSuite</span>
+              <img 
+                src="/images/toolsuite-logo.png" 
+                alt="ToolSuite" 
+                className="h-10 w-auto object-contain"
+              />
             </Link>
             <p className="text-[#A0A0A0] text-sm leading-relaxed mb-6 max-w-sm">
               50+ premium tools for AI, product research, ecom, content, ads & automation — all under one subscription. Save $6,000+ every month.
