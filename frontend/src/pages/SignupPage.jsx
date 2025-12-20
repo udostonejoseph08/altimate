@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Eye, EyeOff, ArrowRight, Wrench, Mail, Lock, User } from 'lucide-react';
+import { Eye, EyeOff, ArrowRight, Mail, Lock, User } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Label } from '../components/ui/label';
@@ -42,10 +42,11 @@ const SignupPage = () => {
         <div className="w-full max-w-md">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 mb-8">
-            <div className="w-10 h-10 rounded-lg bg-[#007AFF] flex items-center justify-center">
-              <Wrench className="w-5 h-5 text-white" />
-            </div>
-            <span className="text-xl font-bold text-white">ToolSuite</span>
+            <img 
+              src="/images/toolsuite-logo.png" 
+              alt="ToolSuite" 
+              className="h-10 w-auto object-contain"
+            />
           </Link>
 
           {/* Header */}
