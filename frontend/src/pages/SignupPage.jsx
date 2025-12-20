@@ -131,7 +131,7 @@ const SignupPage = () => {
                 </span>
               ) : (
                 <span className="flex items-center gap-2">
-                  Get Access — $50/mo
+                  Get Access — $29.95/mo
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </span>
               )}
