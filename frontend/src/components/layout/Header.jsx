@@ -75,7 +75,7 @@ const Header = () => {
             </Button>
             <Button
               className="btn-primary rounded-lg px-6"
-              onClick={() => navigate('/signup')}
+              onClick={() => window.open('https://whop.com/toolsuite/buy-vip/?a=mrtrendtime', '_blank')}
             >
               Get Access
             </Button>
