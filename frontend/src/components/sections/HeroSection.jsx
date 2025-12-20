@@ -42,7 +42,7 @@ const HeroSection = () => {
             <Button
               size="lg"
               className="btn-primary text-lg px-8 py-6 rounded-xl glow-blue group"
-              onClick={() => navigate('/signup')}
+              onClick={() => window.open('https://whop.com/toolsuite/buy-vip/?a=mrtrendtime', '_blank')}
             >
               Get Access Now
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
