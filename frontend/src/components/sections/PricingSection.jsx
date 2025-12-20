@@ -1,11 +1,9 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Check, ArrowRight, Sparkles } from 'lucide-react';
 import { Button } from '../ui/button';
 import { pricing } from '../../data/mock';
 
 const PricingSection = () => {
-  const navigate = useNavigate();
   const [billingPeriod, setBillingPeriod] = useState('monthly');
 
   const currentPlan = billingPeriod === 'monthly' ? pricing.monthly : pricing.yearly;
