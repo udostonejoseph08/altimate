@@ -44,50 +44,74 @@ export const features = [
 export const toolCategories = [
   {
     id: "ecom",
-    name: "E-commerce & Ads",
+    name: "ECOM & ADS",
     tools: [
-      { name: "PiPiAds", price: "$263/mo", icon: "TrendingUp" },
-      { name: "Kalodata", price: "$199/mo", icon: "BarChart3" },
-      { name: "Minea", price: "$99/mo", icon: "Search" },
-      { name: "AdSpy", price: "$149/mo", icon: "Eye" },
-      { name: "Dropship.io", price: "$29/mo", icon: "Package" },
-      { name: "Sell The Trend", price: "$39/mo", icon: "Flame" }
+      { name: "Pipiads", price: "$260/mo", icon: "TrendingUp" },
+      { name: "Adspy", price: "$149/mo", icon: "Eye" },
+      { name: "PPSpy", price: "$299/mo", icon: "Search" },
+      { name: "Atria", price: "$159/mo", icon: "Target" },
+      { name: "Adscalp", price: "$79/mo", icon: "BarChart3" },
+      { name: "Shopunter", price: "$60/mo", icon: "ShoppingCart" },
+      { name: "Peeksta", price: "$49/mo", icon: "Binoculars" },
+      { name: "NicheScraper", price: "$13/mo", icon: "Filter" },
+      { name: "Adsparo", price: "$70/mo", icon: "Megaphone" },
+      { name: "Viralytic", price: "$99/mo", icon: "Flame" },
+      { name: "SpyHero", price: "$149/mo", icon: "Shield" },
+      { name: "Kalodata", price: "$399/mo", icon: "Database" },
+      { name: "Adworld Prime", price: "$59/mo", icon: "Globe" },
+      { name: "Signails", price: "$350/mo", icon: "Signal" }
     ]
   },
   {
     id: "ai",
-    name: "AI & Automation",
+    name: "AI & AUTOMATION",
     tools: [
       { name: "ChatGPT Plus", price: "$20/mo", icon: "Bot" },
-      { name: "Claude Pro", price: "$20/mo", icon: "Brain" },
-      { name: "Midjourney", price: "$30/mo", icon: "Image" },
-      { name: "ElevenLabs", price: "$22/mo", icon: "Mic" },
-      { name: "Runway ML", price: "$35/mo", icon: "Video" },
-      { name: "Jasper AI", price: "$49/mo", icon: "Pencil" }
+      { name: "Claude Max", price: "$200/mo", icon: "Brain" },
+      { name: "Gemini Ultra", price: "$275/mo", icon: "Sparkles" },
+      { name: "HeavyGrok", price: "$30/mo", icon: "Cpu" },
+      { name: "Perplexity Max", price: "$200/mo", icon: "Search" },
+      { name: "CreativeOS", price: "$99/mo", icon: "Palette" },
+      { name: "StealthWriter AI", price: "$50/mo", icon: "Pencil" },
+      { name: "GetHookd", price: "$97/mo", icon: "Anchor" },
+      { name: "Denote", price: "$100/mo", icon: "FileText" },
+      { name: "Quillbot", price: "$20/mo", icon: "Feather" },
+      { name: "Brain.fm", price: "$10/mo", icon: "Music" },
+      { name: "Udemy", price: "$35/mo", icon: "GraduationCap" },
+      { name: "Trint", price: "$89/mo", icon: "FileAudio" },
+      { name: "Hailuo AI", price: "$99/mo", icon: "Wand2" }
     ]
   },
   {
     id: "design",
-    name: "Design & Editing",
+    name: "DESIGN & EDITING",
     tools: [
-      { name: "Canva Pro", price: "$15/mo", icon: "Palette" },
-      { name: "Figma", price: "$15/mo", icon: "Figma" },
-      { name: "Adobe Express", price: "$10/mo", icon: "Wand2" },
-      { name: "Remove.bg", price: "$29/mo", icon: "Eraser" },
-      { name: "Photoroom", price: "$13/mo", icon: "Camera" },
-      { name: "CapCut Pro", price: "$10/mo", icon: "Film" }
+      { name: "Canva Pro", price: "$15/mo", icon: "Paintbrush" },
+      { name: "Figma", price: "$16/mo", icon: "Figma" },
+      { name: "Freepik", price: "$36/mo", icon: "Image" },
+      { name: "Photoroom", price: "$20/mo", icon: "Camera" },
+      { name: "Picsart", price: "$10/mo", icon: "ImagePlus" },
+      { name: "Paccora", price: "$29/mo", icon: "Package" },
+      { name: "Mediamodifier", price: "$99/mo", icon: "Layers" },
+      { name: "DesignBeast", price: "$69/mo", icon: "Shapes" },
+      { name: "Capcut", price: "$15/mo", icon: "Film" },
+      { name: "Jitter", price: "$19/mo", icon: "Move" },
+      { name: "Unsplash", price: "$13/mo", icon: "ImageDown" },
+      { name: "PicLumen", price: "$10/mo", icon: "Sun" },
+      { name: "Fish Audio", price: "$15/mo", icon: "AudioLines" }
     ]
   },
   {
     id: "content",
-    name: "Content Creation",
+    name: "CONTENT CREATION",
     tools: [
-      { name: "Opus Clip", price: "$19/mo", icon: "Scissors" },
-      { name: "Descript", price: "$24/mo", icon: "FileAudio" },
-      { name: "Synthesia", price: "$30/mo", icon: "UserCircle" },
-      { name: "Pictory", price: "$23/mo", icon: "Clapperboard" },
-      { name: "Copy.ai", price: "$49/mo", icon: "FileText" },
-      { name: "Writesonic", price: "$19/mo", icon: "Type" }
+      { name: "HeyGen", price: "$178/mo", icon: "Video" },
+      { name: "Leonardo AI", price: "$60/mo", icon: "Brush" },
+      { name: "Ideogram AI", price: "$60/mo", icon: "Type" },
+      { name: "Foreplay", price: "$99/mo", icon: "PlayCircle" },
+      { name: "Mokker AI", price: "$45/mo", icon: "Box" },
+      { name: "Captions.ai", price: "$799/mo", icon: "Subtitles" },
+      { name: "VidIQ", price: "$19/mo", icon: "Youtube" }
     ]
   }
 ];
