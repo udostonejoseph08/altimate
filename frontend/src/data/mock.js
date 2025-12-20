@@ -218,8 +218,23 @@ export const faqs = [
 
 export const pricing = {
   monthly: {
-    price: "$50",
+    price: "$29.95",
     period: "/month",
+    features: [
+      "50+ Premium Tools Access",
+      "One-Click Auto Login",
+      "24/7 Priority Support",
+      "New Tools Every Month",
+      "Private Discord Community",
+      "No Credit Limits",
+      "Cancel Anytime"
+    ]
+  },
+  yearly: {
+    price: "$179.95",
+    period: "/year",
+    monthlyEquivalent: "$14.99/mo",
+    savings: "Save 50%",
     features: [
       "50+ Premium Tools Access",
       "One-Click Auto Login",
