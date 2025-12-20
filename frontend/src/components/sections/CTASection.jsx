@@ -1,11 +1,8 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
 import { ArrowRight, Zap } from 'lucide-react';
 import { Button } from '../ui/button';
 
 const CTASection = () => {
-  const navigate = useNavigate();
-
   return (
     <section className="py-24 bg-[#13161C] relative overflow-hidden">
       {/* Background decoration */}
