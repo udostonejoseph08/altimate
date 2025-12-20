@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Check, ArrowRight, Sparkles } from 'lucide-react';
 import { Button } from '../ui/button';
@@ -6,6 +6,9 @@ import { pricing } from '../../data/mock';
 
 const PricingSection = () => {
   const navigate = useNavigate();
+  const [billingPeriod, setBillingPeriod] = useState('monthly');
+
+  const currentPlan = billingPeriod === 'monthly' ? pricing.monthly : pricing.yearly;
 
   return (
     <section id="pricing" className="py-24 bg-[#13161C] relative overflow-hidden">
@@ -28,6 +31,33 @@ const PricingSection = () => {
           </p>
         </div>
 
+        {/* Billing toggle */}
+        <div className="flex items-center justify-center gap-4 mb-10">
+          <button
+            onClick={() => setBillingPeriod('monthly')}
+            className={`px-6 py-2.5 rounded-full text-sm font-medium transition-all ${
+              billingPeriod === 'monthly'
+                ? 'bg-[#007AFF] text-white'
+                : 'bg-[#1A1D24] text-[#A0A0A0] hover:text-white border border-[#2A2D35]'
+            }`}
+          >
+            Monthly
+          </button>
+          <button
+            onClick={() => setBillingPeriod('yearly')}
+            className={`px-6 py-2.5 rounded-full text-sm font-medium transition-all flex items-center gap-2 ${
+              billingPeriod === 'yearly'
+                ? 'bg-[#007AFF] text-white'
+                : 'bg-[#1A1D24] text-[#A0A0A0] hover:text-white border border-[#2A2D35]'
+            }`}
+          >
+            Yearly
+            <span className="px-2 py-0.5 rounded-full bg-green-500/20 text-green-400 text-xs font-semibold">
+              Save 50%
+            </span>
+          </button>
+        </div>
+
         {/* Pricing card */}
         <div className="max-w-lg mx-auto">
           <div className="relative p-8 rounded-3xl bg-[#1A1D24] border-2 border-[#007AFF] glow-blue-sm">
@@ -35,25 +65,37 @@ const PricingSection = () => {
             <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
               <div className="px-4 py-1.5 rounded-full bg-[#007AFF] text-white text-sm font-semibold flex items-center gap-2">
                 <Sparkles className="w-4 h-4" />
-                Most Popular
+                {billingPeriod === 'yearly' ? 'Best Value' : 'Most Popular'}
               </div>
             </div>
 
             {/* Price */}
             <div className="text-center mb-8 pt-4">
               <div className="flex items-baseline justify-center gap-1 mb-2">
-                <span className="text-5xl md:text-6xl font-bold text-white">{pricing.monthly.price}</span>
-                <span className="text-[#6B7280] text-lg">{pricing.monthly.period}</span>
+                <span className="text-5xl md:text-6xl font-bold text-white">{currentPlan.price}</span>
+                <span className="text-[#6B7280] text-lg">{currentPlan.period}</span>
               </div>
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-green-500/10 text-green-400 text-sm">
-                <span>Save {pricing.savings}</span>
-                <span className="text-green-400/60">{pricing.savingsPeriod}</span>
-              </div>
+              {billingPeriod === 'yearly' && (
+                <div className="flex items-center justify-center gap-3">
+                  <span className="text-[#A0A0A0] text-sm">
+                    {pricing.yearly.monthlyEquivalent}
+                  </span>
+                  <span className="px-2 py-1 rounded-full bg-green-500/10 text-green-400 text-sm font-medium">
+                    {pricing.yearly.savings}
+                  </span>
+                </div>
+              )}
+              {billingPeriod === 'monthly' && (
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-green-500/10 text-green-400 text-sm">
+                  <span>Save {pricing.savings}</span>
+                  <span className="text-green-400/60">{pricing.savingsPeriod}</span>
+                </div>
+              )}
             </div>
 
             {/* Features */}
             <ul className="space-y-4 mb-8">
-              {pricing.monthly.features.map((feature, index) => (
+              {currentPlan.features.map((feature, index) => (
                 <li key={index} className="flex items-center gap-3">
                   <div className="w-5 h-5 rounded-full bg-[#007AFF]/10 flex items-center justify-center flex-shrink-0">
                     <Check className="w-3 h-3 text-[#007AFF]" />
