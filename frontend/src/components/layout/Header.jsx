@@ -113,7 +113,7 @@ const Header = () => {
                 </Button>
                 <Button
                   className="w-full btn-primary"
-                  onClick={() => { setIsMobileMenuOpen(false); navigate('/signup'); }}
+                  onClick={() => { setIsMobileMenuOpen(false); window.open('https://whop.com/toolsuite/buy-vip/?a=mrtrendtime', '_blank'); }}
                 >
                   Get Access
                 </Button>
