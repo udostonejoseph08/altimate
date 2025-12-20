@@ -1,12 +1,9 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
-import { ArrowRight, Check, Sparkles } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
 import { Button } from '../ui/button';
 import { heroData } from '../../data/mock';
 
 const HeroSection = () => {
-  const navigate = useNavigate();
-
   return (
     <section className="relative min-h-screen flex items-center pt-24 pb-16 bg-topo overflow-hidden">
       {/* Background effects */}
