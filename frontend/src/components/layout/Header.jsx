@@ -67,13 +67,6 @@ const Header = () => {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-4">
             <Button
-              variant="ghost"
-              className="text-[#A0A0A0] hover:text-white hover:bg-transparent"
-              onClick={() => navigate('/login')}
-            >
-              Sign In
-            </Button>
-            <Button
               className="btn-primary rounded-lg px-6"
               onClick={() => window.open('https://whop.com/toolsuite/buy-vip/?a=mrtrendtime', '_blank')}
             >
