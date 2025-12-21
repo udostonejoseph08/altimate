@@ -98,13 +98,6 @@ const Header = () => {
               ))}
               <div className="flex flex-col gap-3 mt-4 pt-4 border-t border-[#2A2D35]">
                 <Button
-                  variant="outline"
-                  className="w-full btn-secondary"
-                  onClick={() => { setIsMobileMenuOpen(false); navigate('/login'); }}
-                >
-                  Sign In
-                </Button>
-                <Button
                   className="w-full btn-primary"
                   onClick={() => { setIsMobileMenuOpen(false); window.open('https://whop.com/toolsuite/buy-vip/?a=mrtrendtime', '_blank'); }}
                 >
