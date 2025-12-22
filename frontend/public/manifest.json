@@ -1,0 +1,23 @@
+{
+  "short_name": "ToolSuite",
+  "name": "ToolSuite - All-in-One Platform | 50+ Premium AI Tools",
+  "description": "Access 50+ premium AI tools for product research, eCommerce, content creation, advertising, and automation. One subscription, one login.",
+  "icons": [
+    {
+      "src": "/images/toolsuite-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/toolsuite-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#007AFF",
+  "background_color": "#0B0D13",
+  "categories": ["business", "productivity", "utilities"],
+  "lang": "en-GB"
+}
