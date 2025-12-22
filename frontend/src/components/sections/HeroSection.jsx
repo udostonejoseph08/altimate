@@ -22,11 +22,9 @@ const HeroSection = () => {
           </div>
 
           {/* Title */}
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-2 animate-fade-in-up stagger-1">
+          <h1 id="hero-title" className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-2 animate-fade-in-up stagger-1">
             {heroData.title}
-          </h1>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold gradient-text mb-8 animate-fade-in-up stagger-2">
-            {heroData.highlight}
+            <span className="block gradient-text">{heroData.highlight}</span>
           </h1>
 
           {/* Subtitle */}
