@@ -56,7 +56,7 @@ const HeroSection = () => {
           </div>
 
           {/* Stats */}
-          <div className="grid grid-cols-3 gap-6 max-w-xl mx-auto animate-fade-in-up stagger-5">
+          <div className="grid grid-cols-3 gap-6 max-w-xl mx-auto animate-fade-in-up stagger-4" role="list" aria-label="Key statistics">
             {heroData.stats.map((stat, index) => (
               <div key={index} className="text-center">
                 <div className="text-2xl md:text-3xl font-bold gradient-text mb-1">
