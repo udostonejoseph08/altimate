@@ -5,9 +5,9 @@ import { heroData } from '../../data/mock';
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center pt-24 pb-16 bg-topo overflow-hidden">
+    <section className="relative min-h-screen flex items-center pt-24 pb-16 bg-topo overflow-hidden" aria-labelledby="hero-title">
       {/* Background effects */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#007AFF] rounded-full opacity-5 blur-3xl" />
         <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-[#61DAFB] rounded-full opacity-5 blur-3xl" />
       </div>
