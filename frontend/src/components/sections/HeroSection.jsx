@@ -28,7 +28,7 @@ const HeroSection = () => {
           </h1>
 
           {/* Subtitle */}
-          <p className="text-lg md:text-xl text-[#A0A0A0] mb-10 max-w-2xl mx-auto leading-relaxed animate-fade-in-up stagger-3">
+          <p className="text-lg md:text-xl text-[#A0A0A0] mb-10 max-w-2xl mx-auto leading-relaxed animate-fade-in-up stagger-2">
             {heroData.subtitle}
           </p>
 
