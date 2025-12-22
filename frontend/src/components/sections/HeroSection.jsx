@@ -70,7 +70,7 @@ const HeroSection = () => {
           </div>
 
           {/* Price highlight */}
-          <div className="mt-12 animate-fade-in-up stagger-6">
+          <div className="mt-12 animate-fade-in-up stagger-5">
             <div className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl bg-[#1A1D24] border border-[#2A2D35]">
               <div className="flex items-center gap-1">
                 <span className="text-3xl md:text-4xl font-bold text-white">{heroData.price}</span>
